@@ -3,7 +3,7 @@ package com.anupamrai.Ex_01_Basics;
 import files.payload;
 import io.restassured.path.json.JsonPath;
 
-public class ComplexJsonParse {
+public class ComplexJsonparse {
 
     public static void main(String[] args) {
         JsonPath js = new JsonPath(payload.coursePrice());
@@ -32,9 +32,6 @@ public class ComplexJsonParse {
             String coursesTitle = js.getString("courses[" + i + "].title");
             System.out.println(js.get("courses["+i+"].price").toString());
             System.out.println(coursesTitle);
-
-
-
 
         }
 
